@@ -1015,11 +1015,11 @@ section,
 }
 
 .about .profile-figure .profile-photo {
-  width: 88%;
-  max-width: 440px;
+  width: 89%;
+  max-width: 550px;
   border-radius: 18px;
   box-shadow: 0 10px 30px color-mix(in srgb, var(--default-color), transparent 92%);
-  transform: translateY(0);
+  transform: translateY(-50px);
   transition: transform 0.3s ease-in-out;
 }
 
@@ -2978,4 +2978,75 @@ section,
 --------------------------------------------------------------*/
 .starter-section {
   /* Add your styles here */
+}
+
+
+
+/* ayan added css for design */
+
+
+/* Skill Card Animation */
+.skills .skill-box {
+  height: 100%;
+  padding: 25px;
+  background: var(--surface-color);
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 88%);
+  border-radius: 12px;
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease,
+              border-color 0.3s ease;
+}
+
+.skills .skill-box:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent-color);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.skills .skill-box h3 {
+  transition: color 0.3s ease;
+}
+
+.skills .skill-box:hover h3 {
+  color: var(--accent-color);
+}
+
+.skills .skill-box p {
+  margin-bottom: 0;
+  line-height: 1.7;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skills .skill-box {
+    transition: none;
+  }
+
+  .skills .skill-box:hover {
+    transform: none;
+  }
+}
+
+/* ayan added css for design * done /
+
+/* Fix excessive spacing between Hero and About sections */
+
+#hero {
+  margin-bottom: 0 !important;
+  padding-bottom: 30px !important;
+}
+
+#about {
+  margin-top: 0 !important;
+  padding-top: 30px !important;
+}
+
+/* Prevent unexpected section spacing */
+main.main > section {
+  margin-top: 0;
+}
+
+/* Keep section backgrounds and layout consistent */
+#hero,
+#about {
+  min-height: auto;
 }
